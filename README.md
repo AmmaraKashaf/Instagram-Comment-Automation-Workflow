@@ -1,1 +1,7 @@
-# Instagram-Comment-Automation-Workflow
+Managing Instagram comments manually can become difficult as engagement grows. Businesses and creators often struggle to respond quickly to every comment, which can lead to missed interactions and reduced engagement. This workflow solves that problem by automating the entire comment response process, allowing comments to be handled instantly and consistently without manual effort.
+
+The workflow begins with a webhook verification process that securely connects Instagram's API to the automation system. Once verified, incoming comment events are received through a webhook where the message data is extracted and prepared for processing. A quick response step ensures that the webhook request is acknowledged immediately so the system can continue processing without delays.
+
+Before generating a reply, the workflow checks Instagram API rate limits to ensure the system stays within allowed request thresholds. If the request is valid, the comment is sent to an AI model that analyzes the message and generates a contextual reply. This allows the system to produce dynamic and natural responses instead of repetitive automated messages.
+
+After the AI response is generated, the workflow sends the reply back to Instagram automatically. It also logs successful interactions to Google Sheets for monitoring and records any errors for troubleshooting. This automation improves response speed, reduces manual workload, and helps maintain consistent engagement with followers.
